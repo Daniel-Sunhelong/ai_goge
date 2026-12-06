@@ -1,0 +1,82 @@
+---
+name: editorial-cover
+description: >-
+  Design high-impact, restrained international conceptual top covers and posters for
+  long-form articles (X Articles 5:2 1983x793, WeChat Official Account 2.35:1, Substack,
+  YouTube, podcasts) across 22 curated deep-thought visual styles. Use when the user
+  provides an article, draft, or topic and asks for a top cover, poster, or cover prompt.
+---
+
+# Editorial Cover
+
+Transform any long-form article, essay, or topic into a restrained, thought-provoking international top cover where visual metaphor, negative space, composition, and (optional) integrated typography work as one unified visual statement.
+
+> **Core Boundary**: Top covers are **purely conceptual and editorial** — do NOT place cartoon mascots or personal 3D IP avatars on top covers unless the user explicitly asks for them. (For personal IP inline article illustrations, use `personal-ip-illustrator`.)
+
+## Workflow
+
+1. **Smart Intake, Creative Ideation & Interactive Selection**:
+   - **If the user pastes an article, draft, or notes**:
+     - Distill the core tension or hook into 1–3 crisp cover title candidates (if text is requested).
+     - Use the **Visual Creativity Engine** below to pitch **2–3 distinct, cliché-free visual concepts** (1 sentence each).
+   - **If style, concept, or platform ratio is unspecified**:
+     - Read [styles-catalog.md](./references/styles-catalog.md) and [platform-catalog.md](./references/platform-catalog.md).
+     - Recommend the **top 3–4 best-matching styles** from the 22-style catalog with a 1-line rationale each.
+     - Ask the user in one concise step to pick: (1) Creative Concept, (2) Visual Style (#1–22 or custom), and (3) Platform / Aspect Ratio & Text Mode (default **wordless** for X Articles `5:2`; wordless or short title for WeChat `2.35:1`).
+   - **If the user already specified topic, style, and ratio**: skip questioning and proceed directly.
+
+2. **Load Single Style**:
+   - Lock strictly to the chosen style from [styles-catalog.md](./references/styles-catalog.md). Never mix conflicting aesthetics.
+   - Strip all brand, trademark, and creator names; describe only pure visual craft, materials, lighting, and form.
+
+3. **Output**:
+   - If the host environment has an image generation tool, generate the cover directly at the requested (or closest supported) aspect ratio with clean crop margins for exact target dimensions.
+   - If the user asks for a prompt only, output a clean single-style prompt (never dump the entire 22-style catalog).
+
+---
+
+## Visual Creativity Engine
+
+Never settle for literal illustration or first-reaction clichés. Every concept must use at least one of these **5 Art-Direction Lenses**:
+
+1. **Tension & Juxtaposition**: Place the article's sharpest opposing forces in direct visual dialogue (e.g., frantic chaos vs. calm order, tiny individual vs. monumental system).
+2. **Visual Pun & Object Substitution**: Replace a predictable symbol with an unexpected everyday object that creates an "aha!" moment (e.g., an hourglass whose lower bulb grows into a tree for compounding).
+3. **Extreme Scale Shift**: Magnify an invisible mental state into monumental architecture, or shrink a vast system onto a single tabletop controlled by one calm hand.
+4. **Decisive Moment**: Freeze the 0.1 second *before* or *during* transformation (hand resting on a single switch, pulling a lever, stepping across a threshold).
+5. **Article-Native Anchor**: Extract concrete metaphors, objects, or stories already written inside the user's article.
+
+### Anti-Cliché Blacklist
+Unless explicitly requested, ban generic AI tropes:
+- AI / Tech ≠ glowing blue brain or generic humanoid robot head.
+- Ideas ≠ floating lightbulb above a head.
+- Wealth ≠ flying bills or plain piles of gold coins.
+- Growth ≠ plain red upward arrow chart.
+- Anxiety ≠ person holding their head in despair.
+
+---
+
+## Core Design Rules
+
+### 1. Wordless vs. Integrated Typography
+- **X Articles (`5:2`)**: Default to **wordless pure-metaphor artwork** so the image breathes above the article headline and never risks text artifacts.
+- **When text IS requested**: Typography must be spatially integrated (architectural monolith, stage backdrop, structural wall, or disciplined Swiss grid) — never pasted on as a flat afterthought.
+  - 1–4 Chinese characters (or 1–2 English words): monumental single-line centerpiece.
+  - 5–10 Chinese characters: balanced 2-line hierarchy with generous kerning and zero occlusion.
+  - If no subtitle is supplied, **never** invent extra text.
+
+### 2. Grounding, Camera & Safe Zones
+- Always establish a clear supporting plane (architectural floor, tabletop, plinth, horizon, or grid baseline).
+- Match camera angle to style: straight-on frontal symmetry for engraving/editorial/minimalist covers; elevated 45° for clean 3D dioramas; subtle low-angle for epic scale.
+- Enforce platform safe zones from [platform-catalog.md](./references/platform-catalog.md) (especially WeChat `2.35:1` center `1:1` safe zone and X `5:2` `1983×793` wide band).
+
+### 3. Color & Lighting Branching (Zero Conflict)
+- **Monochrome / Engraving / Scratchboard (#1–5, #11, #13)**: Strict black, charcoal, and warm off-white paper (optional single spot accent in #3); rely on negative space and chiaroscuro.
+- **Warm Still-Life (#6)**: Warm sand/beige surface, crisp raking sunlight shadows, muted matte objects.
+- **Dark Tech & Artifacts (#14–15)**: Deep matte charcoal/black base with 1px luminous borders or macro tabletop lighting.
+- **Colorful Editorial / Clean 3D (#7–10, #12, #16–22)**: Strictly 3–4 restrained, harmonious colors. No gaudy rainbow clutter.
+
+### 4. Final Quality Gate
+Before delivering:
+1. Zero garbled characters, zero unrequested subtitles, zero fake serial numbers, signatures, or watermarks.
+2. Safe zone preserved for the target platform crop.
+3. Instant visual punch at first glance, clear metaphor at second glance, restrained craft at third glance.
