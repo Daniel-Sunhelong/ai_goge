@@ -1,4 +1,4 @@
-# Creator Visual Skills
+# ai_goge
 
 [English](./README.en.md)
 
@@ -15,7 +15,7 @@
 把下面这句话发给支持 Agent Skills 的 AI 工具即可安装：
 
 ```text
-请安装这个仓库里的全部 Skills：https://github.com/Daniel-Sunhelong/creator-visual-skills
+请安装这个仓库里的全部 Skills：https://github.com/Daniel-Sunhelong/ai_goge
 ```
 
 ---

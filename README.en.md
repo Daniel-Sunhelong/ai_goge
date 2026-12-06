@@ -1,4 +1,4 @@
-# Creator Visual Skills
+# ai_goge
 
 [中文](./README.md)
 
@@ -15,7 +15,7 @@ Designed for writers on X Articles (`5:2`, `1983×793`), Substack, WeChat Offici
 Send this line to any AI Agent that supports Agent Skills:
 
 ```text
-Please install all Skills from this repository: https://github.com/Daniel-Sunhelong/creator-visual-skills
+Please install all Skills from this repository: https://github.com/Daniel-Sunhelong/ai_goge
 ```
 
 ---
