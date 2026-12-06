@@ -11,7 +11,7 @@ description: >-
 
 Transform any long-form article, essay, or topic into a restrained, thought-provoking international top cover where visual metaphor, negative space, composition, and (optional) integrated typography work as one unified visual statement.
 
-> **Core Boundary**: Top covers are **purely conceptual and editorial** — do NOT place cartoon mascots or personal 3D IP avatars on top covers unless the user explicitly asks for them. (For personal IP inline article illustrations, use `personal-ip-illustrator`.)
+> **Core Boundary**: Top covers are **purely conceptual and editorial** — keep covers restrained, thought-provoking, and free of cartoon mascots unless the user explicitly asks for one.
 
 ## Workflow
 
