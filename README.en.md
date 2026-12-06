@@ -66,3 +66,5 @@ See full safe-zone specifications in [`skills/editorial-cover/references/platfor
 ## License
 
 Skill instructions and code in this repository are released under the [MIT License](./LICENSE).
+
+> Want a dedicated **3D Personal IP** for consistent inline article illustrations? Check out the standalone companion repo: [`ai_goge_ip`](https://github.com/Daniel-Sunhelong/ai_goge_ip)

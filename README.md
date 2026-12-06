@@ -101,3 +101,5 @@
 ## 开源协议
 
 本项目代码与 Skill 提示词规范基于 [MIT License](./LICENSE) 开源。
+
+> 想用自己的 **3D 个人 IP** 画高一致性文中插图？请查看独立配套仓库：[`ai_goge_ip`](https://github.com/Daniel-Sunhelong/ai_goge_ip)
