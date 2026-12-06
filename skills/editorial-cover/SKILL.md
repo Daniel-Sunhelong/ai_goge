@@ -38,23 +38,30 @@ Transform any long-form article, essay, or topic into a restrained, thought-prov
 
 ---
 
-## Visual Creativity Engine
+## Visual Creativity Engine (3-Stage Master Art-Direction Protocol)
 
-Never settle for literal illustration or first-reaction clichés. Every concept must use at least one of these **5 Art-Direction Lenses**:
+Never just tell the model to "be creative" and settle for literal illustration or first-reaction clichés. Every cover concept MUST pass this **3-Stage Master Art-Direction Protocol** before generation:
 
-1. **Tension & Juxtaposition**: Place the article's sharpest opposing forces in direct visual dialogue (e.g., frantic chaos vs. calm order, tiny individual vs. monumental system).
-2. **Visual Pun & Object Substitution**: Replace a predictable symbol with an unexpected everyday object that creates an "aha!" moment (e.g., an hourglass whose lower bulb grows into a tree for compounding).
-3. **Extreme Scale Shift**: Magnify an invisible mental state into monumental architecture, or shrink a vast system onto a single tabletop controlled by one calm hand.
-4. **Decisive Moment**: Freeze the 0.1 second *before* or *during* transformation (hand resting on a single switch, pulling a lever, stepping across a threshold).
-5. **Article-Native Anchor**: Extract concrete metaphors, objects, or stories already written inside the user's article.
+### Stage 1 — The Visual Punch (Stop the Scroll)
+Find the article's sharpest conflict, paradox, or counter-intuitive truth and compress it into **one unmistakable visual collision** that hits the brain in under 1 second:
+- **Tension & Juxtaposition**: Place opposing forces in direct visual dialogue (e.g., frantic chaos vs. calm order, tiny individual vs. monumental system).
+- **Visual Pun & Object Substitution**: Swap a predictable symbol with an unexpected everyday object that triggers an instant "aha!" (e.g., an hourglass whose lower bulb grows into a tree for compounding).
+- **Extreme Scale Shift**: Magnify an invisible mental state into monumental architecture, or shrink a vast system onto one tabletop controlled by one calm hand.
 
-### Anti-Cliché Blacklist
-Unless explicitly requested, ban generic AI tropes:
-- AI / Tech ≠ glowing blue brain or generic humanoid robot head.
-- Ideas ≠ floating lightbulb above a head.
-- Wealth ≠ flying bills or plain piles of gold coins.
-- Growth ≠ plain red upward arrow chart.
-- Anxiety ≠ person holding their head in despair.
+### Stage 2 — The Story Appeal Hook (Create a Curiosity Gap)
+A great top cover **never explains or spoils the whole article** — it plants a deliberate **curiosity gap** (like a single unexplained anomaly or a decisive moment) that compels the reader to ask *"What is happening here?"* and click:
+- **Decisive Moment**: Freeze the 0.1 second *before* or *during* transformation (hand resting on a single approval switch, pulling a lever, stepping across a threshold).
+- **Article-Native Anchor**: Extract one concrete, unexpected metaphor or detail already written inside the user's article so the image feels custom-built rather than stock art.
+
+### Stage 3 — Ruthless Subtraction (Make It Unforgettable)
+Audit the conceived scene and **delete every element that does not directly serve the core idea**:
+- Ask of every object: *"If I remove this, does the metaphor still land?"* If yes, remove it. Preserve generous anti-dopamine negative space.
+- **Anti-Cliché Blacklist**: Unless explicitly requested, ban generic AI tropes:
+  - AI / Tech ≠ glowing blue brain or generic humanoid robot head.
+  - Ideas ≠ floating lightbulb above a head.
+  - Wealth ≠ flying bills or plain piles of gold coins.
+  - Growth ≠ plain red upward arrow chart.
+  - Anxiety ≠ person holding their head in despair.
 
 ---
 
