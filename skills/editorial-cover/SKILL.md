@@ -26,7 +26,7 @@ Transform any long-form article, essay, or topic into a restrained, thought-prov
    - **If the user already specified topic, style, and ratio**: skip questioning and proceed directly.
 
 2. **Load Single Style**:
-   - Lock strictly to the chosen style from [styles-catalog.md](./references/styles-catalog.md). Never mix conflicting aesthetics.
+   - Lock strictly to the chosen style from [styles-catalog.md](./references/styles-catalog.md), and optionally consult the bundled visual examples in [reference-library.md](./references/reference-library.md) (`./references/style-gallery/`). **Strict rule**: reference images calibrate visual style, texture, lighting, and restraint ONLY — never copy their subject matter or layout.
    - Strip all brand, trademark, and creator names; describe only pure visual craft, materials, lighting, and form.
 
 3. **Output**:

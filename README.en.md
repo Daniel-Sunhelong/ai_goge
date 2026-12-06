@@ -40,6 +40,15 @@ See full specifications in [`skills/editorial-cover/references/styles-catalog.md
 
 ---
 
+## Bundled 134-Image International Style Reference Gallery
+
+[`skills/editorial-cover/references/style-gallery/`](./skills/editorial-cover/references/style-gallery/) bundles 134 curated international cover examples organized into **11 clean visual style folders** and tagged with aspect-ratio prefixes (`[5-2]`, `[16-9]`, `[3-2]`, `[1-1]`, `[3-4]`) for AI style calibration (see [`reference-library.md`](./skills/editorial-cover/references/reference-library.md)).
+
+> [!NOTE]
+> **Reference-Only Disclaimer**: Images inside `style-gallery/` are included **strictly for visual style study and AI art-direction reference**. Never copy original compositions or redistribute them commercially. All copyrights belong to their respective original creators; open an issue for immediate removal upon request.
+
+---
+
 ## License
 
-Released under the [MIT License](./LICENSE).
+Skill instructions and code in this repository are released under the [MIT License](./LICENSE).

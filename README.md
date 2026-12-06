@@ -71,6 +71,15 @@
 
 ---
 
+## 内置 134 张海外视觉风格参考图库
+
+仓库内 [`skills/editorial-cover/references/style-gallery/`](./skills/editorial-cover/references/style-gallery/) 已按 **11 个纯净视觉风格目录** 与 **常用画幅前缀（`[5-2]`、`[16-9]`、`[3-2]`、`[1-1]`、`[3-4]`）** 整理收录了 134 张海外高水准封面样例，供 AI Agent 校准光影、材质与留白克制度（详见 [`reference-library.md`](./skills/editorial-cover/references/reference-library.md)）。
+
+> [!NOTE]
+> **参考图使用声明**：`style-gallery/` 下的图片**仅作为视觉风格学习与 AI 审美参考使用**，严禁照抄原图构图或内容，也不用于商业二次分发。所有参考图版权归原作者所有，如原作者不希望被收录，请提交 Issue 联系，我们将第一时间移除。
+
+---
+
 ## 开源协议
 
-本项目基于 [MIT License](./LICENSE) 开源。
+本项目代码与 Skill 提示词规范基于 [MIT License](./LICENSE) 开源。
