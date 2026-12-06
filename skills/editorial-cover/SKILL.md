@@ -25,8 +25,11 @@ Transform any long-form article, essay, or topic into a restrained, thought-prov
      - Ask the user in one concise step to pick: (1) Creative Concept, (2) Visual Style (#1–22 or custom), and (3) Platform / Aspect Ratio & Text Mode (default **wordless** for X Articles `5:2`; wordless or short title for WeChat `2.35:1`).
    - **If the user already specified topic, style, and ratio**: skip questioning and proceed directly.
 
-2. **Load Single Style**:
-   - Lock strictly to the chosen style from [styles-catalog.md](./references/styles-catalog.md), and optionally consult the bundled visual examples in [reference-library.md](./references/reference-library.md) (`./references/style-gallery/`). **Strict rule**: reference images calibrate visual style, texture, lighting, and restraint ONLY — never copy their subject matter or layout.
+2. **Active Style & Creative Calibration from the Reference Gallery**:
+   - Lock strictly to the chosen style from [styles-catalog.md](./references/styles-catalog.md).
+   - **ALWAYS consult** [reference-library.md](./references/reference-library.md) and **open/inspect 1–2 matching reference images** inside `./references/style-gallery/` for the chosen style before drafting the final image prompt.
+   - Study how those real references achieve **visual wit, composition rhythm, negative space, lighting, and texture**, then fuse that exact craft and creative sensibility with the user's article content.
+   - **Rule of thumb**: Absorb the *visual craft, restraint, and clever metaphor technique* from the reference images; invent a **100% original subject and scene** tailored to the user's article (never copy the reference's literal objects).
    - Strip all brand, trademark, and creator names; describe only pure visual craft, materials, lighting, and form.
 
 3. **Output**:
