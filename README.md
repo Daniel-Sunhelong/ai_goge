@@ -74,6 +74,21 @@
 
 ---
 
+## 风格参考样图墙（直接预览）
+
+*(以下样图除首张原创外，均取自 `style-gallery/`，**仅作视觉风格学习与审美校准参考**；点击目录可查看全部 134 张分类参考图。)*
+
+| 风格方向 | 参考样图 | 风格方向 | 参考样图 |
+| :---: | :---: | :---: | :---: |
+| **01. 暗黑刮版画与黑白超现实大片** | ![01](./skills/editorial-cover/references/style-gallery/01-%E6%9A%97%E9%BB%91%E5%88%AE%E7%89%88%E7%94%BB%E4%B8%8E%E9%BB%91%E7%99%BD%E8%B6%85%E7%8E%B0%E5%AE%9E%E5%A4%A7%E7%89%87/%5B5-2%5D_%E5%BE%AE%E5%B0%8F%E5%AE%87%E8%88%AA%E5%91%98%E7%9A%84%E6%B4%9E%E7%AA%9F%E5%9B%9E%E8%B7%AF.jpg) | **02. 浅纸底居中单一古典版画 + 单点色** | ![02](./skills/editorial-cover/references/style-gallery/02-%E6%B5%85%E7%BA%B8%E5%BA%95%E5%B1%85%E4%B8%AD%E5%8D%95%E4%B8%80%E5%8F%A4%E5%85%B8%E7%89%88%E7%94%BB/%5B16-9%E6%A8%AA%E7%89%88%5D_koe-3decisions.jpg) |
+| **03. 暖米色极简静物光影实拍** | ![03](./skills/editorial-cover/references/style-gallery/03-%E6%9A%96%E7%B1%B3%E8%89%B2%E6%9E%81%E7%AE%80%E9%9D%99%E7%89%A9%E5%85%89%E5%BD%B1%E5%AE%9E%E6%8B%8D/%5B5-2%5D_HTy4iQsXYAERjB9.jpeg) | **04. 暗黑实体档案与质感道具** | ![04](./skills/editorial-cover/references/style-gallery/04-%E6%9A%97%E9%BB%91%E5%AE%9E%E4%BD%93%E6%A1%A3%E6%A1%88%E4%B8%8E%E8%B4%A8%E6%84%9F%E9%81%93%E5%85%B7/%5B16-9%E6%A8%AA%E7%89%88%5D_dickie-ai.jpg) |
+| **05. 古典雕像 × 现代科技撞色** | ![05](./skills/editorial-cover/references/style-gallery/05-%E5%8F%A4%E5%85%B8%E8%89%BA%E6%9C%AF%E9%9B%95%E5%83%8F%E4%B8%8E%E7%8E%B0%E4%BB%A3%E6%8B%BC%E8%B4%B4/%5B16-9%E6%A8%AA%E7%89%88%5D_24-every-cover2.jpg) | **06. 极简思维模型与黑底几何图表** | ![06](./skills/editorial-cover/references/style-gallery/06-%E6%9E%81%E7%AE%80%E6%80%9D%E7%BB%B4%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%95%B0%E6%8D%AE%E5%9B%BE%E8%A1%A8/%5B16-9%E6%A8%AA%E7%89%88%5D_koe-niche.png) |
+| **07. 极简黑白线稿与编辑插画** | ![07](./skills/editorial-cover/references/style-gallery/07-%E6%9E%81%E7%AE%80%E9%BB%91%E7%99%BD%E7%BA%BF%E7%A8%BF%E4%B8%8E%E8%BD%BB%E7%BC%96%E8%BE%91%E6%8F%92%E7%94%BB/%5B1-1%E6%96%B9%E5%9B%BE%5D_26-fs-mental-models.jpg) | **08. 艺术绘画与复古叙事插画** | ![08](./skills/editorial-cover/references/style-gallery/08-%E8%89%BA%E6%9C%AF%E7%BB%98%E7%94%BB%E4%B8%8E%E5%8F%99%E4%BA%8B%E6%8F%92%E7%94%BB/%5B3-2%E4%B8%93%E6%A0%8F%E6%A8%AA%E7%89%88%5D_079_Works%20in%20Progress__How%20the%20world%20wiped%20out%20smallpox%20for%20under%20two%20bil.jpg) |
+| **09. 网格极简大字报与涂黑诗** | ![09](./skills/editorial-cover/references/style-gallery/09-%E7%BD%91%E6%A0%BC%E6%9E%81%E7%AE%80%E5%A4%A7%E5%AD%97%E6%8A%A5%E4%B8%8E%E6%B6%82%E9%BB%91%E8%AF%97/%5B3-4%E7%AB%96%E7%89%88%5D_17-austin-blackout.jpeg) | **10. 超现实电影感与纪实摄影** | ![10](./skills/editorial-cover/references/style-gallery/10-%E7%94%B5%E5%BD%B1%E6%84%9F%E7%BA%AA%E5%AE%9E%E4%B8%8E%E5%8E%86%E5%8F%B2%E4%BA%BA%E7%89%A9%E6%91%84%E5%BD%B1/%5B16-9%E6%A8%AA%E7%89%88%5D_mack-weird.jpg) |
+| **11. 博主人物特写与视频封面** | ![11](./skills/editorial-cover/references/style-gallery/11-%E5%8D%9A%E4%B8%BB%E4%BA%BA%E7%89%A9%E7%89%B9%E5%86%99%E4%B8%8E%E8%A7%86%E9%A2%91%E5%B0%81%E9%9D%A2/%5B3-2%E4%B8%93%E6%A0%8F%E6%A8%AA%E7%89%88%5D_33-lenny-cover.jpg) | **12. 黑白哲学版画场景（原创 5:2 样图）** | ![12](./screenshots/monochrome-philosophical-engraving-5x2.jpg) |
+
+---
+
 ## 内置 134 张海外视觉风格参考图库
 
 仓库内 [`skills/editorial-cover/references/style-gallery/`](./skills/editorial-cover/references/style-gallery/) 已按 **11 个纯净视觉风格目录** 与 **常用画幅前缀（`[5-2]`、`[16-9]`、`[3-2]`、`[1-1]`、`[3-4]`）** 整理收录了 134 张海外高水准封面样例，供 AI Agent 校准光影、材质与留白克制度（详见 [`reference-library.md`](./skills/editorial-cover/references/reference-library.md)）。
