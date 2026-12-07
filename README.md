@@ -61,7 +61,7 @@
 
 ## 内置 24 种海外深度视觉风格（一视同仁，均含元素上限与防炫技护栏）
 
-完整工艺规范见 [`skills/editorial-cover/references/styles-catalog.md`](./skills/editorial-cover/references/styles-catalog.md)（每次使用时默认智能推荐 3–4 种最搭风格，用户也可随时查看全部 24 种或自由指定任意编号/自定义风格）：
+完整工艺规范见 [`skills/editorial-cover/references/styles-catalog.md`](./skills/editorial-cover/references/styles-catalog.md)（每次使用时默认智能推荐 **4 种**反差鲜明的最搭风格，用户也可随时查看全部 24 种或自由指定任意编号/自定义风格）：
 
 * **A. 哲学版画与黑白深度（5 种）**
   1. 黑白哲学版画场景风 ｜ 2. 暗黑刮版画 / 黑白超现实史诗大片 ｜ 3. 浅纸底居中单一版画意象 + 单点色 ｜ 4. 黑底极简几何哲理风 ｜ 5. 涂黑诗 / 黑墨删减书页风

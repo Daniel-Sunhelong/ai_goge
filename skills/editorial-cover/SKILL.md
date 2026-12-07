@@ -22,7 +22,7 @@ Transform any long-form article, essay, or topic into a restrained, thought-prov
      - Use the **Visual Creativity Engine** below to pitch **2–3 distinct, cliché-free visual concepts** (1 sentence each).
    - **If style, concept, or platform ratio is unspecified**:
      - Read [styles-catalog.md](./references/styles-catalog.md) and [platform-catalog.md](./references/platform-catalog.md).
-     - Recommend the **top 3–4 best-matching styles** from the 24-style catalog with a 1-line rationale each, **and explicitly let the user know they can view all 24 styles (`看全部风格`) or pick any `#1–24` / custom style freely**.
+     - Recommend **4 distinct, best-matching styles** from the 24-style catalog with a 1-line rationale each (covering varied visual tones rather than 4 similar styles), **and explicitly let the user know they can view all 24 styles (`看全部风格`) or pick any `#1–24` / custom style freely**.
      - Ask the user in one concise step to pick: (1) Creative Concept, (2) Visual Style (#1–24 or custom), and (3) Platform / Aspect Ratio & Text Mode (default **wordless** for X Articles `5:2`; **bold short title** for Xiaohongshu `3:4`; wordless or short title for WeChat `2.35:1`).
    - **If the user already specified topic, style, and ratio**: skip questioning and proceed directly.
 
