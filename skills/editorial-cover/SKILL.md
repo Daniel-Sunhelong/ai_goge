@@ -18,7 +18,7 @@ Transform any long-form article, essay, or topic into a restrained, thought-prov
 
 1. **Smart Intake, Headline Packaging, Creative Ideation & Interactive Selection**:
    - **If the user pastes an article, draft, or notes**:
-     - **Headline Packaging**: If the user has NOT locked an exact title (or asks to improve the title), apply the **6 Headline × Cover Packaging Rules** below to propose **3 high-CTR title candidates** (concrete-fact contrast / counter-intuitive hook / conversational story hook) that complement — never repeat — the cover visual. If the user already locked an exact title, respect it verbatim.
+     - **Headline Packaging (Zero-Friction Trigger)**: If the article/file **already has a clear title** (e.g., a `# Title` heading), **respect it silently and do NOT ask the user to pick a new title** (avoid redundant questions!). Only apply the **6 Headline × Cover Packaging Rules** below to propose 3 title candidates when: (a) the user explicitly asks to write/improve titles, (b) the input is an untitled draft/notes, or (c) distilling a ≤ 2-line short hook for a Xiaohongshu `3:4` cover.
      - Use the **Visual Creativity Engine** below to pitch **2–3 distinct, cliché-free visual concepts** (1 sentence each).
    - **If style, concept, or platform ratio is unspecified**:
      - Read [styles-catalog.md](./references/styles-catalog.md) and [platform-catalog.md](./references/platform-catalog.md).
