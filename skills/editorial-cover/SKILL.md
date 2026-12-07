@@ -16,9 +16,9 @@ Transform any long-form article, essay, or topic into a restrained, thought-prov
 
 ## Workflow
 
-1. **Smart Intake, Creative Ideation & Interactive Selection**:
+1. **Smart Intake, Headline Packaging, Creative Ideation & Interactive Selection**:
    - **If the user pastes an article, draft, or notes**:
-     - Distill the core tension or hook into 1–3 crisp cover title candidates (if text is requested).
+     - **Headline Packaging**: If the user has NOT locked an exact title (or asks to improve the title), apply the **6 Headline × Cover Packaging Rules** below to propose **3 high-CTR title candidates** (concrete-fact contrast / counter-intuitive hook / conversational story hook) that complement — never repeat — the cover visual. If the user already locked an exact title, respect it verbatim.
      - Use the **Visual Creativity Engine** below to pitch **2–3 distinct, cliché-free visual concepts** (1 sentence each).
    - **If style, concept, or platform ratio is unspecified**:
      - Read [styles-catalog.md](./references/styles-catalog.md) and [platform-catalog.md](./references/platform-catalog.md).
@@ -36,6 +36,18 @@ Transform any long-form article, essay, or topic into a restrained, thought-prov
 3. **Output**:
    - If the host environment has an image generation tool, generate the cover directly at the requested (or closest supported) aspect ratio with clean crop margins for exact target dimensions.
    - If the user asks for a prompt only, output a clean single-style prompt (never dump the entire 24-style catalog).
+
+---
+
+## Headline × Cover Packaging Rules (6 Universal Principles)
+
+Apply these 6 universal rules whenever proposing article titles or distilling short cover text (for Xiaohongshu `3:4` / WeChat `2.35:1`):
+1. **Concrete Facts Over Empty Adjectives**: Use specific numbers, timeframes, real artifacts, or measurable outcomes; **ban** empty hype words (e.g., "ultimate", "mind-blowing", "game-changing", "最强", "颠覆", "震撼", "干货满满").
+2. **Clear Over Clever**: The reader must grasp what the article is about and why it matters to them within **1 second** — never write cryptic literary riddles.
+3. **Counter-Intuitive Contrast & Curiosity Gap**: Create a sharp expectation mismatch (setup vs. twist, small effort vs. big result, or challenging common wisdom) that compels the click.
+4. **Hit Existing Pain or Desire**: Name the exact bottleneck or aspiration already on the reader's mind instead of lecturing them.
+5. **Human Voice & Slippery-Slide First Line**: Write like speaking directly to a smart friend; **ban** corporate buzzwords ("empower", "ecosystem", "synergy", "赋能", "抓手", "生态", "矩阵"). Open a curiosity gap without spoiling the ending.
+6. **Headline & Cover Must Complement, Never Duplicate**: Let the cover deliver the visual metaphor and the headline deliver the factual/verbal hook. Never paste the full long article title verbatim onto the cover; when a platform needs on-cover text (`3:4` Xiaohongshu or `2.35:1` WeChat), distill a punchy ≤ 2-line short hook that plays off the main headline.
 
 ---
 
