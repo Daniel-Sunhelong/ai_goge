@@ -31,7 +31,8 @@ See full safe-zone specifications in [`skills/editorial-cover/references/platfor
 | **X Profile Header Banner** | `3:1` | `1500 × 500` | Leave lower-left clear for profile avatar |
 | **YouTube / Bilibili / X Post Image** | `16:9` | `1920 × 1080` / `1280 × 720` | Clean margins; avoid bottom-right timestamp overlay |
 | **Substack / Editorial Newsletter** | `3:2` / `16:9` | `1456 × 970` / `1456 × 819` | Balanced editorial margins |
-| **Xiaohongshu / Vertical Poster** | `3:4` / `4:5` | `1242 × 1660` / `1080 × 1350` | Vertical focal hierarchy |
+| **Xiaohongshu Vertical Cover** | `3:4` | `1242 × 1660` / `1080 × 1440` | **Bold short title by default** (≤ 2 lines); keep title & subject inside the **vertically centered `1:1` safe zone** (12%–15% top/bottom margin) |
+| **Vertical Conceptual Poster** | `4:5` | `1080 × 1350` | Vertical focal hierarchy |
 | **Podcast / WeChat Secondary Cover** | `1:1` | `1080 × 1080` | Centered symmetrical focal composition |
 
 ---

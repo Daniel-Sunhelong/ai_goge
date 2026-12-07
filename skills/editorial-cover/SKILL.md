@@ -69,6 +69,7 @@ Audit the conceived scene and **delete every element that does not directly serv
 
 ### 1. Wordless vs. Integrated Typography
 - **X Articles (`5:2`)**: Default to **wordless pure-metaphor artwork** so the image breathes above the article headline and never risks text artifacts.
+- **Xiaohongshu (`3:4`, `1242×1660` / `1080×1440`)**: Default **WITH crisp, high-contrast short title text** (≤ 2 lines, instantly readable in a dual-column mobile feed) while keeping our restrained international aesthetic; place title & core subject safely inside the **vertically centered `1:1` safe zone** (top & bottom ~12%–15% clear).
 - **When text IS requested**: Typography must be spatially integrated (architectural monolith, stage backdrop, structural wall, or disciplined Swiss grid) — never pasted on as a flat afterthought.
   - 1–4 Chinese characters (or 1–2 English words): monumental single-line centerpiece.
   - 5–10 Chinese characters: balanced 2-line hierarchy with generous kerning and zero occlusion.

@@ -7,5 +7,6 @@
 | **X Profile Header (X 主页头图)** | `3:1` | `1500 × 500` | `21:9` or `16:9` | Keep lower-left corner clear for the profile avatar overlap. |
 | **YouTube / Bilibili / X Post Image** | `16:9` | `1920 × 1080` or `1280 × 720` | `16:9` | Leave clean margins; keep text away from bottom-right duration badge. |
 | **Substack / Editorial Newsletter** | `3:2` or `16:9` | `1456 × 970` or `1456 × 819` | `3:2` or `16:9` | Clean balanced margins; generous breathing room. |
-| **Xiaohongshu / Vertical Poster** | `3:4` or `4:5` | `1242 × 1660` or `1080 × 1350` | `3:4` or `4:5` | Vertical focal hierarchy; avoid edge crowding. |
+| **Xiaohongshu Cover (小红书竖版封面)** | `3:4` | `1242 × 1660` or `1080 × 1440` | `3:4` | **Default WITH bold short title** (≤ 2 lines, legible in dual-column mobile feed). Keep title & focal subject inside the **vertically centered `1:1` safe zone** (leave top & bottom ~12%–15% clean breathing room to avoid feed crop & bottom UI overlap). |
+| **Vertical Conceptual Poster (竖版海报)** | `4:5` | `1080 × 1350` | `4:5` | Vertical focal hierarchy; avoid edge crowding. |
 | **Podcast / WeChat Secondary Cover** | `1:1` | `1080 × 1080` | `1:1` | Centered symmetrical focal composition. |
