@@ -4,7 +4,7 @@
 
 A focused AI Agent Skill (`editorial-cover`) for **restrained, high-taste international long-form article covers**.
 
-Designed for writers on X Articles (`5:2`, `1983×793`), Substack, WeChat Official Accounts (`2.35:1`), and independent newsletters — ditching flashy AI clichés in favor of quiet, editorial visual metaphors across **22 curated visual styles** and **134 organized international style reference samples**.
+Designed for writers on X Articles (`5:2`, `1983×793`), Substack, WeChat Official Accounts (`2.35:1`), Xiaohongshu (`3:4`, `1242×1660`), and independent newsletters — ditching flashy AI clichés in favor of quiet, editorial visual metaphors across **24 curated visual styles** (each with clear element limits and anti-over-rendering guardrails) and **134 organized international style reference samples**.
 
 ![ai_goge 4-Style Contrast Hero Banner](./screenshots/hero-banner.jpg)
 
