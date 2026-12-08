@@ -20,6 +20,15 @@ Please install the Skill from this repository: https://github.com/Daniel-Sunhelo
 
 ---
 
+## Highlights
+
+- **Pure Conceptual Cover Aesthetic**: Built for X Articles (`5:2`, `1983×793`, **wordless by default**), WeChat Official Accounts (`2.35:1`, **center `1:1` safe zone**), and Xiaohongshu (`3:4`, `1242×1660`, crisp short title).
+- **Headline × Cover Packaging (6 Universal Rules)**: Proposes 3 high-CTR titles for untitled drafts or on request—concrete facts, 1-second clarity, curiosity gap, zero hype/buzzwords, and strict headline-cover complementarity.
+- **3-Stage Master Art-Direction Protocol**: Visual Punch → Story Appeal Hook → Ruthless Subtraction + Anti-Cliché Blacklist (bans glowing blue brains, lightbulbs, flying cash, plain red arrows).
+- **24 Equal Curated International Styles**: Recommends 4 contrasting styles by default (or lets users browse all 24 / pick any `#1–24`). See [`skills/editorial-cover/references/styles-catalog.md`](./skills/editorial-cover/references/styles-catalog.md).
+
+---
+
 ## Supported Platforms & Cover Ratios
 
 See full safe-zone specifications in [`skills/editorial-cover/references/platform-catalog.md`](./skills/editorial-cover/references/platform-catalog.md):

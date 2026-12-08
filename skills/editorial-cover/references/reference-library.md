@@ -20,7 +20,7 @@
 | `07-极简黑白线稿与轻编辑插画` | 14 | `16:9`, `3:2`, `1:1` | **#11 Minimalist Editorial Line Art** / **#10 Risograph & Screenprint** |
 | `08-艺术绘画与叙事插画` | 10 | `16:9`, `3:2` | **#17 Flat Vector Gradient** / **#18 Mid-Century Modern Poster** |
 | `09-网格极简大字报与涂黑诗` | 14 | `16:9`, `1:1`, `3:4` | **#9 Minimalist Grid Typographic** / **#5 Blackout Poetry** |
-| `10-电影感纪实与历史人物摄影` | 10 | `16:9`, `3:2` | **#22 Surreal 35mm Conceptual Film** / **#13 Vintage Newspaper & Archive** |
+| `10-电影感纪实与历史人物摄影` | 10 | `16:9`, `3:2` | **#24 Surreal 35mm Conceptual Film** / **#13 Vintage Newspaper & Archive** |
 | `11-博主人物特写与视频封面` | 9 | `16:9`, `3:2` | *(Creator Portrait & Video Thumbnail Reference)* |
 
 See the complete per-file resolution and ratio list in [`./style-gallery/风格与尺寸总表.md`](./style-gallery/风格与尺寸总表.md).
