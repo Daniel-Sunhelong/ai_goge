@@ -4,7 +4,7 @@
 
 A focused AI Agent Skill (`editorial-cover`) for **restrained, high-taste international long-form article covers**.
 
-Designed for writers on X Articles (`5:2`, `1983×793`), Substack, WeChat Official Accounts (`2.35:1`), Xiaohongshu (`3:4`, `1242×1660`), and independent newsletters — ditching flashy AI clichés in favor of quiet, editorial visual metaphors across **24 curated visual styles** (each with clear element limits and anti-over-rendering guardrails) and **227 deduplicated, craft-aligned international reference samples**.
+Designed for writers on X Articles (`5:2`, `1983×793`), Substack, WeChat Official Accounts (`2.35:1`), Xiaohongshu (`3:4`, `1242×1660`), and independent newsletters — ditching flashy AI clichés in favor of quiet, editorial visual metaphors across **24 curated visual styles** (each with clear element limits and anti-over-rendering guardrails) and **233 deduplicated, craft-aligned international reference samples**.
 
 ![ai_goge 4-Style Contrast Hero Banner](./screenshots/hero-banner.jpg)
 
@@ -31,7 +31,7 @@ npx skills add Daniel-Sunhelong/ai_goge
 - **Pure Conceptual Cover Aesthetic**: Built for X Articles (`5:2`, `1983×793`, **wordless by default**), WeChat Official Accounts (`2.35:1`, **center `1:1` safe zone**), and Xiaohongshu (`3:4`, `1242×1660`, crisp short title).
 - **Headline × Cover Packaging (6 Universal Rules)**: Proposes 3 high-CTR titles for untitled drafts or on request—concrete facts, 1-second clarity, curiosity gap, zero hype/buzzwords, and strict headline-cover complementarity.
 - **3-Stage Master Art-Direction Protocol**: Visual Punch → Story Appeal Hook → Ruthless Subtraction + Anti-Cliché Blacklist (bans glowing blue brains, lightbulbs, flying cash, plain red arrows).
-- **24-Bucket Rebuilt Reference Gallery**: Upgraded from the legacy 11 folders to **227 curated, deduplicated covers mapped 1-to-1 to all 24 official styles** (excluding talking-head portraits, social screenshots, and template clones). See [`skills/editorial-cover/references/reference-library.md`](./skills/editorial-cover/references/reference-library.md).
+- **24-Bucket Rebuilt Reference Gallery**: Upgraded from the legacy 11 folders to **233 curated, deduplicated covers mapped 1-to-1 to all 24 official styles** (excluding talking-head portraits, social screenshots, and template clones). See [`skills/editorial-cover/references/reference-library.md`](./skills/editorial-cover/references/reference-library.md).
 
 ---
 
@@ -54,14 +54,14 @@ See full safe-zone specifications in [`skills/editorial-cover/references/platfor
 
 ## Visual Style Showcase (16 Featured High-Contrast Works)
 
-*(16 standout high-contrast picks below; all **227** categorized reference covers live inside [`skills/editorial-cover/references/style-gallery/`](./skills/editorial-cover/references/style-gallery/) **strictly for visual style study & calibration**.)*
+*(16 standout high-contrast picks below; all **233** categorized reference covers live inside [`skills/editorial-cover/references/style-gallery/`](./skills/editorial-cover/references/style-gallery/) **strictly for visual style study & calibration**.)*
 
 | Style Direction | Reference Sample | Style Direction | Reference Sample |
 | :---: | :---: | :---: | :---: |
 | **01. Monochrome Engraving Scene** | ![01](./skills/editorial-cover/references/style-gallery/01-%E9%BB%91%E7%99%BD%E5%93%B2%E5%AD%A6%E7%89%88%E7%94%BB%E5%9C%BA%E6%99%AF%E9%A3%8E/%5B5-2%5D_%40ItsKieranDrew_2120866253367914557.jpg) | **02. Dark Scratchboard & Surrealism** | ![02](./skills/editorial-cover/references/style-gallery/02-%E6%9A%97%E9%BB%91%E5%88%AE%E7%89%88%E7%94%BB%E4%B8%8E%E9%BB%91%E7%99%BD%E8%B6%85%E7%8E%B0%E5%AE%9E%E5%8F%B2%E8%AF%97%E5%A4%A7%E7%89%87/%5B5-2%5D_%E5%BE%AE%E5%B0%8F%E5%AE%87%E8%88%AA%E5%91%98%E7%9A%84%E6%B4%9E%E7%AA%9F%E5%9B%9E%E8%B7%AF.jpg) |
 | **03. Centered Engraving + Spot Accent** | ![03](./skills/editorial-cover/references/style-gallery/03-%E6%B5%85%E7%BA%B8%E5%BA%95%E5%B1%85%E4%B8%AD%E5%8D%95%E4%B8%80%E7%89%88%E7%94%BB%E6%84%8F%E8%B1%A1%2B%E5%8D%95%E7%82%B9%E8%89%B2/%5B16-9%E6%A8%AA%E7%89%88%5D_koe-3decisions.jpg) | **04. Dark Minimalist Geometry** | ![04](./skills/editorial-cover/references/style-gallery/04-%E9%BB%91%E5%BA%95%E6%9E%81%E7%AE%80%E5%87%A0%E4%BD%95%E5%93%B2%E7%90%86%E9%A3%8E/%5B5-2%5D_%40danshipper_2125635204018540754.jpg) |
 | **06. Warm Sand-Beige Still-Life** | ![06](./skills/editorial-cover/references/style-gallery/06-%E6%9A%96%E7%B1%B3%E8%89%B2%E6%9E%81%E7%AE%80%E9%9D%99%E7%89%A9%E5%85%89%E5%BD%B1%E5%AE%9E%E6%8B%8D%E9%A3%8E/%5B5-2%5D_%40dickiebush_2102753461796262232.jpg) | **07. Classic Sculpture + Vivid Accent** | ![07](./skills/editorial-cover/references/style-gallery/07-%E5%8F%A4%E5%85%B8%E7%89%88%E7%94%BB%E9%9B%95%E5%83%8F%C3%97%E7%8E%B0%E4%BB%A3%E7%A7%91%E6%8A%80%E6%92%9E%E8%89%B2%E9%A3%8E/%5B16-9%E6%A8%AA%E7%89%88%5D_24-every-cover2.jpg) |
-| **08. Editorial Photo Collage** | ![08](./skills/editorial-cover/references/style-gallery/08-%E7%BA%B8%E8%B4%A8%E6%9D%82%E5%BF%97%E6%8B%BC%E8%B4%B4%E9%A3%8E/%5B16-9%E6%A8%AA%E7%89%88%5D_06-every-midjourney.jpg) | **10. Risograph & Screenprint** | ![10](./skills/editorial-cover/references/style-gallery/10-%E5%AD%94%E7%89%88%E5%A5%97%E5%8D%B0%E4%B8%8E%E4%B8%9D%E7%BD%91%E5%8D%B0%E5%88%B7%E9%A3%8E/%5B5-2%5D_%40Nicolascole77_2084981622739489255.jpg) |
+| **08. Editorial Photo Collage** | ![08](./skills/editorial-cover/references/style-gallery/08-%E7%BA%B8%E8%B4%A8%E6%9D%82%E5%BF%97%E6%8B%BC%E8%B4%B4%E9%A3%8E/%5B16-9%E6%A8%AA%E7%89%88%5D_06-every-midjourney.jpg) | **10. Risograph & Screenprint** | ![10](./skills/editorial-cover/references/style-gallery/10-%E5%AD%94%E7%89%88%E5%A5%97%E5%8D%B0%E4%B8%8E%E4%B8%9D%E7%BD%91%E5%8D%B0%E5%88%B7%E9%A3%8E/%5B5-2%5D_%40Nicolascole77_2084981623339489255.jpg) |
 | **12. Mental Model & Diagram** | ![12](./skills/editorial-cover/references/style-gallery/12-%E6%9E%81%E7%AE%80%E6%80%9D%E7%BB%B4%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%A6%82%E5%BF%B5%E5%9B%BE%E8%A1%A8%E9%A3%8E/%5B16-9%E6%A8%AA%E7%89%88%5D_koe-human30.jpg) | **14. Dark Mode Bento Glow** | ![14](./skills/editorial-cover/references/style-gallery/14-%E6%9A%97%E9%BB%91%E6%9E%81%E7%AE%80%E5%8D%A1%E7%89%87%E5%85%89%E6%99%95%E7%A7%91%E6%8A%80%E9%A3%8E/%5B5-2%5D_%40rauchg_2127907745345229302.jpg) |
 | **15. Dark Tactile Dossier Tabletop** | ![15](./skills/editorial-cover/references/style-gallery/15-%E6%9A%97%E9%BB%91%E5%AE%9E%E4%BD%93%E6%A1%A3%E6%A1%88%E4%B8%8E%E5%A4%8D%E5%8F%A4%E9%81%93%E5%85%B7%E6%A1%8C%E6%8B%8D%E9%A3%8E/%5B16-9%E6%A8%AA%E7%89%88%5D_dickie-ai.jpg) | **16. Map & Evidence Board** | ![16](./skills/editorial-cover/references/style-gallery/16-%E5%9C%B0%E5%9B%BE%E6%A1%A3%E6%A1%88%E4%B8%8E%E8%B0%83%E6%9F%A5%E6%8B%BC%E8%B4%B4%E6%9D%BF%E9%A3%8E/%5B5-2%5D_%40garrytan_2054064931515855118.jpg) |
 | **18. Mid-Century Modern Poster** | ![18](./skills/editorial-cover/references/style-gallery/18-%E5%A4%8D%E5%8F%A4%E4%B8%AD%E4%B8%96%E7%BA%AA%E7%8E%B0%E4%BB%A3%E6%B5%B7%E6%8A%A5%E9%A3%8E/%5B3-2%E4%B8%93%E6%A0%8F%E6%A8%AA%E7%89%88%5D_079_Works_in_Progress_How_the_world_wiped_out_smallpox_for_under_two_bil.jpg) | **20. Dual-Brand Minimal Connection** | ![20](./skills/editorial-cover/references/style-gallery/20-%E5%8F%8C%E5%93%81%E7%89%8C%E6%9E%81%E7%AE%80%E5%8D%8F%E5%90%8C%E8%BF%9E%E6%8E%A5%E9%A3%8E/%5B5-2%5D_%40nutlope_2067281915887943890.jpg) |
@@ -75,15 +75,15 @@ Full craft rules and guardrails live in [`skills/editorial-cover/references/styl
 
 ### A. Philosophical Engraving & Monochrome Depth (5 Styles)
 
-1. **Monochrome Philosophical Engraving Scene** ([4 samples](./skills/editorial-cover/references/style-gallery/01-%E9%BB%91%E7%99%BD%E5%93%B2%E5%AD%A6%E7%89%88%E7%94%BB%E5%9C%BA%E6%99%AF%E9%A3%8E))
+1. **Monochrome Philosophical Engraving Scene** ([5 samples](./skills/editorial-cover/references/style-gallery/01-%E9%BB%91%E7%99%BD%E5%93%B2%E5%AD%A6%E7%89%88%E7%94%BB%E5%9C%BA%E6%99%AF%E9%A3%8E))
    - **Craft**: 19th-century copperplate cross-hatching and pen stippling on warm aged off-white paper; 1–2 tiny solitary silhouettes facing monumental symbolic architecture.
    - **Guardrail**: Keep lines crisp and quiet; zero color, zero cluttered background details.
    - **Best for**: Philosophy essays, cognitive frameworks, long-form personal reflections.
-2. **Dark Chiaroscuro Scratchboard & Ink Surrealism** ([15 samples](./skills/editorial-cover/references/style-gallery/02-%E6%9A%97%E9%BB%91%E5%88%AE%E7%89%88%E7%94%BB%E4%B8%8E%E9%BB%91%E7%99%BD%E8%B6%85%E7%8E%B0%E5%AE%9E%E5%8F%B2%E8%AF%97%E5%A4%A7%E7%89%87))
+2. **Dark Chiaroscuro Scratchboard & Ink Surrealism** ([18 samples](./skills/editorial-cover/references/style-gallery/02-%E6%9A%97%E9%BB%91%E5%88%AE%E7%89%88%E7%94%BB%E4%B8%8E%E9%BB%91%E7%99%BD%E8%B6%85%E7%8E%B0%E5%AE%9E%E5%8F%B2%E8%AF%97%E5%A4%A7%E7%89%87))
    - **Craft**: Pitch-black void with razor-fine white-on-black scratchboard lines, stippling, and dramatic light shafts (subterranean caverns, lone chess king, circular library).
    - **Guardrail**: Preserve true-black negative space; never flatten into muddy mid-gray; best wordless.
    - **Best for**: Deep-work manifestos, existential tech essays, `5:2` X Article headers.
-3. **Centered Isolated Engraving Object + Spot Accent** ([8 samples](./skills/editorial-cover/references/style-gallery/03-%E6%B5%85%E7%BA%B8%E5%BA%95%E5%B1%85%E4%B8%AD%E5%8D%95%E4%B8%80%E7%89%88%E7%94%BB%E6%84%8F%E8%B1%A1%2B%E5%8D%95%E7%82%B9%E8%89%B2))
+3. **Centered Isolated Engraving Object + Spot Accent** ([9 samples](./skills/editorial-cover/references/style-gallery/03-%E6%B5%85%E7%BA%B8%E5%BA%95%E5%B1%85%E4%B8%AD%E5%8D%95%E4%B8%80%E7%89%88%E7%94%BB%E6%84%8F%E8%B1%A1%2B%E5%8D%95%E7%82%B9%E8%89%B2))
    - **Craft**: Vast empty pale-gray or cream paper with **one single** classical ink-engraving object centered cleanly, optionally accented by 1 vivid red or blue spot element.
    - **Guardrail**: Strictly 1 central object; never add extra floating props, borders, or landscapes.
    - **Best for**: Binary choices, discipline, mental models, quiet opinion pieces.
@@ -157,7 +157,7 @@ Full craft rules and guardrails live in [`skills/editorial-cover/references/styl
     - **Craft**: Pure white, warm white, or ultra-light cool-gray canvas with vast negative space and **one single** visual anchor (clean product mark, continuous ink line, or minimal UI pill).
     - **Guardrail**: Confine all color inside the single anchor; NEVER add background grids, code, glow spill, or heavy hardware-ad gloss.
     - **Best for**: Single AI tool tutorials, open-source releases, clean engineering changelogs.
-20. **Dual-Brand Minimal Connection** ([5 samples](./skills/editorial-cover/references/style-gallery/20-%E5%8F%8C%E5%93%81%E7%89%8C%E6%9E%81%E7%AE%80%E5%8D%8F%E5%90%8C%E8%BF%9E%E6%8E%A5%E9%A3%8E))
+20. **Dual-Brand Minimal Connection** ([6 samples](./skills/editorial-cover/references/style-gallery/20-%E5%8F%8C%E5%93%81%E7%89%8C%E6%9E%81%E7%AE%80%E5%8D%8F%E5%90%8C%E8%BF%9E%E6%8E%A5%E9%A3%8E))
     - **Craft**: Light minimalist canvas with vast breathing room; two equal-sized clean tool icons (left & right) joined by **one** clean connector or `vs` / `+` focal node.
     - **Guardrail**: Express exactly **one** relationship between 2 tools; NEVER draw multi-branch architecture diagrams or dashboards.
     - **Best for**: Tool-integration guides (e.g., Claude + MCP / TradingView), head-to-head model comparisons.
@@ -199,7 +199,7 @@ Below is an actual end-to-end run on a long-form engineering essay (*Critical Th
 ---
 
 > [!NOTE]
-> **Reference-Only Disclaimer**: The 227 curated images inside `style-gallery/` are included **strictly for visual style study and AI art-direction reference**. Never copy original compositions or redistribute them commercially. All copyrights belong to their respective original creators; open an issue for immediate removal upon request.
+> **Reference-Only Disclaimer**: The 233 curated images inside `style-gallery/` are included **strictly for visual style study and AI art-direction reference**. Never copy original compositions or redistribute them commercially. All copyrights belong to their respective original creators; open an issue for immediate removal upon request.
 
 ## License
 
