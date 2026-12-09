@@ -2,9 +2,9 @@
 
 [English](./README.en.md)
 
-一套面向 AI Agent 的**海外深度长文顶图封面（`editorial-cover`）**视觉创作 Skill。
+一套面向 AI Agent 的**海外长文顶图封面（`editorial-cover`）**视觉创作 Skill。
 
-拒绝花哨堆砌和廉价 AI 俗套，聚焦全球顶流长文创作者（X Articles、Substack、公众号深度长文、小红书）最耐看的 **24 种克制高级视觉风格**，内置 **三步大师创意检验流程 + 去俗套黑名单**，以及 **134 张按风格与尺寸归类的海外封面参考图库**。
+拒绝花哨堆砌和廉价 AI 俗套，聚焦全球顶流长文创作者（X Articles、Substack、公众号头条、小红书）最耐看的 **24 种克制高级视觉风格**，内置 **三步大师创意检验流程 + 去俗套黑名单**，以及 **227 张按 24 类官方工艺与尺寸去重归档的海外封面参考图库**。
 
 ![ai_goge 4-Style Contrast Hero Banner](./screenshots/hero-banner.jpg)
 
@@ -23,9 +23,9 @@
 ## 核心特性
 
 * **纯概念顶图美学**：专为 X Articles（`5:2`，`1983×793`，默认**纯图无字**）、微信公众号头条（`2.35:1`，内置**中心 `1:1` 安全区**）与小红书（`3:4`，`1242×1660`，默认高对比短标题）优化。
-* **标题 × 封面互补包装（6 条通用硬原则）**：发来文章草稿时，自动按具体事实、清晰直白、反常识反差、直击痛点、零官腔、图文互补 6 条硬原则给出 3 个高点击标题候选，封杀“最强/颠覆/赋能/干货满满”等 AI 废话标题。
+* **标题 × 封面互补包装（6 条通用硬原则）**：发来文章草稿时，自动按具体事实、清晰直白、反常识反差、直击痛点、零官腔、图文互补 6 条硬原则给出 3 个高点击标题候选，封杀浮夸宣传与空洞废话。
 * **三步大师创意检验流程 + 去俗套黑名单**：强制通过视觉重击 → 故事钩子 → 无情减法，封杀发光蓝大脑、头顶灯泡、漫天钞票、普通上升箭头等烂大街符号。
-* **完整海外风格参考库**：完整收录 **134 张按 11 个风格目录与常用比例归类的参考图**（见 [`reference-library.md`](./skills/editorial-cover/references/reference-library.md)），首页精选高反差代表作直观预览。
+* **24 桶独立升级参考图库**：将原 11 个旧目录升级为严格对齐 24 种工艺规范的 **227 张精选参考图**（去除了重复尺寸、真人口播、截屏与低质杂图，见 [`reference-library.md`](./skills/editorial-cover/references/reference-library.md)）。
 
 ---
 
@@ -46,32 +46,140 @@
 
 ---
 
-## 精选风格反差样图墙（直接预览）
+## 精选风格反差样图墙（主界面高亮预览）
 
-*(首页精选 10 张高反差代表作供直观预览，全部 **134 张** 完整参考图均保留在 [`skills/editorial-cover/references/style-gallery/`](./skills/editorial-cover/references/style-gallery/) 目录中；**仅作视觉风格学习与审美校准参考**。)*
+*(从 24 类升级图库中精选 16 张风格反差最强、视觉辨识度最高的代表作放到首页直接预览；全部 **227 张** 精选参考图均保留在 [`skills/editorial-cover/references/style-gallery/`](./skills/editorial-cover/references/style-gallery/) 对应风格目录下，**仅作视觉风格学习与审美校准参考**。)*
 
-| 风格方向 | 参考样图 | 风格方向 | 参考样图 |
+| 风格方向 | 代表样图 | 风格方向 | 代表样图 |
 | :---: | :---: | :---: | :---: |
-| **01. 暗黑刮版画与黑白超现实大片** | ![01](./skills/editorial-cover/references/style-gallery/01-%E6%9A%97%E9%BB%91%E5%88%AE%E7%89%88%E7%94%BB%E4%B8%8E%E9%BB%91%E7%99%BD%E8%B6%85%E7%8E%B0%E5%AE%9E%E5%A4%A7%E7%89%87/%5B5-2%5D_%E5%BE%AE%E5%B0%8F%E5%AE%87%E8%88%AA%E5%91%98%E7%9A%84%E6%B4%9E%E7%AA%9F%E5%9B%9E%E8%B7%AF.jpg) | **02. 浅纸底居中单一古典版画 + 单点色** | ![02](./skills/editorial-cover/references/style-gallery/02-%E6%B5%85%E7%BA%B8%E5%BA%95%E5%B1%85%E4%B8%AD%E5%8D%95%E4%B8%80%E5%8F%A4%E5%85%B8%E7%89%88%E7%94%BB/%5B16-9%E6%A8%AA%E7%89%88%5D_koe-3decisions.jpg) |
-| **03. 暖米色极简静物光影实拍** | ![03](./skills/editorial-cover/references/style-gallery/03-%E6%9A%96%E7%B1%B3%E8%89%B2%E6%9E%81%E7%AE%80%E9%9D%99%E7%89%A9%E5%85%89%E5%BD%B1%E5%AE%9E%E6%8B%8D/%5B5-2%5D_HTy4iQsXYAERjB9.jpeg) | **04. 暗黑实体档案与质感道具** | ![04](./skills/editorial-cover/references/style-gallery/04-%E6%9A%97%E9%BB%91%E5%AE%9E%E4%BD%93%E6%A1%A3%E6%A1%88%E4%B8%8E%E8%B4%A8%E6%84%9F%E9%81%93%E5%85%B7/%5B16-9%E6%A8%AA%E7%89%88%5D_dickie-ai.jpg) |
-| **05. 古典雕像 × 现代科技撞色** | ![05](./skills/editorial-cover/references/style-gallery/05-%E5%8F%A4%E5%85%B8%E8%89%BA%E6%9C%AF%E9%9B%95%E5%83%8F%E4%B8%8E%E7%8E%B0%E4%BB%A3%E6%8B%BC%E8%B4%B4/%5B16-9%E6%A8%AA%E7%89%88%5D_24-every-cover2.jpg) | **06. 黑底极简几何与思维模型** | ![06](./skills/editorial-cover/references/style-gallery/06-%E6%9E%81%E7%AE%80%E6%80%9D%E7%BB%B4%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%95%B0%E6%8D%AE%E5%9B%BE%E8%A1%A8/%5B16-9%E6%A8%AA%E7%89%88%5D_koe-niche.png) |
-| **07. 极简黑白线稿与编辑插画** | ![07](./skills/editorial-cover/references/style-gallery/07-%E6%9E%81%E7%AE%80%E9%BB%91%E7%99%BD%E7%BA%BF%E7%A8%BF%E4%B8%8E%E8%BD%BB%E7%BC%96%E8%BE%91%E6%8F%92%E7%94%BB/%5B1-1%E6%96%B9%E5%9B%BE%5D_26-fs-mental-models.jpg) | **08. 艺术绘画与复古叙事插画** | ![08](./skills/editorial-cover/references/style-gallery/08-%E8%89%BA%E6%9C%AF%E7%BB%98%E7%94%BB%E4%B8%8E%E5%8F%99%E4%BA%8B%E6%8F%92%E7%94%BB/%5B3-2%E4%B8%93%E6%A0%8F%E6%A8%AA%E7%89%88%5D_079_Works%20in%20Progress__How%20the%20world%20wiped%20out%20smallpox%20for%20under%20two%20bil.jpg) |
-| **09. 涂黑诗与极简排版** | ![09](./skills/editorial-cover/references/style-gallery/09-%E7%BD%91%E6%A0%BC%E6%9E%81%E7%AE%80%E5%A4%A7%E5%AD%97%E6%8A%A5%E4%B8%8E%E6%B6%82%E9%BB%91%E8%AF%97/%5B3-4%E7%AB%96%E7%89%88%5D_17-austin-blackout.jpeg) | **10. 超现实电影感与纪实摄影** | ![10](./skills/editorial-cover/references/style-gallery/10-%E7%94%B5%E5%BD%B1%E6%84%9F%E7%BA%AA%E5%AE%9E%E4%B8%8E%E5%8E%86%E5%8F%B2%E4%BA%BA%E7%89%A9%E6%91%84%E5%BD%B1/%5B16-9%E6%A8%AA%E7%89%88%5D_mack-weird.jpg) |
+| **01. 黑白哲学版画场景** | ![01](./skills/editorial-cover/references/style-gallery/01-%E9%BB%91%E7%99%BD%E5%93%B2%E5%AD%A6%E7%89%88%E7%94%BB%E5%9C%BA%E6%99%AF%E9%A3%8E/%5B5-2%5D_%40ItsKieranDrew_2120866253367914557.jpg) | **02. 暗黑刮版画超现实大片** | ![02](./skills/editorial-cover/references/style-gallery/02-%E6%9A%97%E9%BB%91%E5%88%AE%E7%89%88%E7%94%BB%E4%B8%8E%E9%BB%91%E7%99%BD%E8%B6%85%E7%8E%B0%E5%AE%9E%E5%8F%B2%E8%AF%97%E5%A4%A7%E7%89%87/%5B5-2%5D_%E5%BE%AE%E5%B0%8F%E5%AE%87%E8%88%AA%E5%91%98%E7%9A%84%E6%B4%9E%E7%AA%9F%E5%9B%9E%E8%B7%AF.jpg) |
+| **03. 浅纸底居中单一版画 + 单点色** | ![03](./skills/editorial-cover/references/style-gallery/03-%E6%B5%85%E7%BA%B8%E5%BA%95%E5%B1%85%E4%B8%AD%E5%8D%95%E4%B8%80%E7%89%88%E7%94%BB%E6%84%8F%E8%B1%A1%2B%E5%8D%95%E7%82%B9%E8%89%B2/%5B16-9%E6%A8%AA%E7%89%88%5D_koe-3decisions.jpg) | **04. 黑底极简几何哲理** | ![04](./skills/editorial-cover/references/style-gallery/04-%E9%BB%91%E5%BA%95%E6%9E%81%E7%AE%80%E5%87%A0%E4%BD%95%E5%93%B2%E7%90%86%E9%A3%8E/%5B5-2%5D_%40danshipper_2125635204018540754.jpg) |
+| **06. 暖米色极简静物实拍** | ![06](./skills/editorial-cover/references/style-gallery/06-%E6%9A%96%E7%B1%B3%E8%89%B2%E6%9E%81%E7%AE%80%E9%9D%99%E7%89%A9%E5%85%89%E5%BD%B1%E5%AE%9E%E6%8B%8D%E9%A3%8E/%5B5-2%5D_%40dickiebush_2102753461796262232.jpg) | **07. 古典雕像 × 现代科技撞色** | ![07](./skills/editorial-cover/references/style-gallery/07-%E5%8F%A4%E5%85%B8%E7%89%88%E7%94%BB%E9%9B%95%E5%83%8F%C3%97%E7%8E%B0%E4%BB%A3%E7%A7%91%E6%8A%80%E6%92%9E%E8%89%B2%E9%A3%8E/%5B16-9%E6%A8%AA%E7%89%88%5D_24-every-cover2.jpg) |
+| **08. 纸质杂志编辑拼贴** | ![08](./skills/editorial-cover/references/style-gallery/08-%E7%BA%B8%E8%B4%A8%E6%9D%82%E5%BF%97%E6%8B%BC%E8%B4%B4%E9%A3%8E/%5B16-9%E6%A8%AA%E7%89%88%5D_06-every-midjourney.jpg) | **10. 孔版套印与丝网印刷** | ![10](./skills/editorial-cover/references/style-gallery/10-%E5%AD%94%E7%89%88%E5%A5%97%E5%8D%B0%E4%B8%8E%E4%B8%9D%E7%BD%91%E5%8D%B0%E5%88%B7%E9%A3%8E/%5B5-2%5D_%40Nicolascole77_2084981622739489255.jpg) |
+| **12. 极简思维模型与图表** | ![12](./skills/editorial-cover/references/style-gallery/12-%E6%9E%81%E7%AE%80%E6%80%9D%E7%BB%B4%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%A6%82%E5%BF%B5%E5%9B%BE%E8%A1%A8%E9%A3%8E/%5B16-9%E6%A8%AA%E7%89%88%5D_koe-human30.jpg) | **14. 暗黑极简卡片光晕科技** | ![14](./skills/editorial-cover/references/style-gallery/14-%E6%9A%97%E9%BB%91%E6%9E%81%E7%AE%80%E5%8D%A1%E7%89%87%E5%85%89%E6%99%95%E7%A7%91%E6%8A%80%E9%A3%8E/%5B5-2%5D_%40rauchg_2127907745345229302.jpg) |
+| **15. 暗黑实体档案与道具桌拍** | ![15](./skills/editorial-cover/references/style-gallery/15-%E6%9A%97%E9%BB%91%E5%AE%9E%E4%BD%93%E6%A1%A3%E6%A1%88%E4%B8%8E%E5%A4%8D%E5%8F%A4%E9%81%93%E5%85%B7%E6%A1%8C%E6%8B%8D%E9%A3%8E/%5B16-9%E6%A8%AA%E7%89%88%5D_dickie-ai.jpg) | **16. 地图档案与调查拼贴板** | ![16](./skills/editorial-cover/references/style-gallery/16-%E5%9C%B0%E5%9B%BE%E6%A1%A3%E6%A1%88%E4%B8%8E%E8%B0%83%E6%9F%A5%E6%8B%BC%E8%B4%B4%E6%9D%BF%E9%A3%8E/%5B5-2%5D_%40garrytan_2054064931515855118.jpg) |
+| **18. 复古中世纪现代海报** | ![18](./skills/editorial-cover/references/style-gallery/18-%E5%A4%8D%E5%8F%A4%E4%B8%AD%E4%B8%96%E7%BA%AA%E7%8E%B0%E4%BB%A3%E6%B5%B7%E6%8A%A5%E9%A3%8E/%5B3-2%E4%B8%93%E6%A0%8F%E6%A8%AA%E7%89%88%5D_079_Works_in_Progress_How_the_world_wiped_out_smallpox_for_under_two_bil.jpg) | **20. 双品牌极简协同连接** | ![20](./skills/editorial-cover/references/style-gallery/20-%E5%8F%8C%E5%93%81%E7%89%8C%E6%9E%81%E7%AE%80%E5%8D%8F%E5%90%8C%E8%BF%9E%E6%8E%A5%E9%A3%8E/%5B5-2%5D_%40nutlope_2067281915887943890.jpg) |
+| **21. 极简影棚 3D 剧场** | ![21](./skills/editorial-cover/references/style-gallery/21-%E6%9E%81%E7%AE%80%E5%BD%B1%E6%A3%9A3D%E5%89%A7%E5%9C%BA%E9%A3%8E/%5B3-2%E4%B8%93%E6%A0%8F%E6%A8%AA%E7%89%88%5D_095_The_Product_Compass_Claude_Agents_in_Your_Product_The_Ultimate_Guide_f.jpg) | **24. 超现实 35mm 电影胶片** | ![24](./skills/editorial-cover/references/style-gallery/24-%E8%B6%85%E7%8E%B0%E5%AE%9E35mm%E7%94%B5%E5%BD%B1%E8%83%B6%E7%89%87%E6%A6%82%E5%BF%B5%E9%A3%8E/%5B5-2%5D_%40DavidOndrej1_2097685690662158387.jpg) |
 
 ---
 
-## 内置 24 种海外深度视觉风格（一视同仁，均含元素上限与防炫技护栏）
+## 内置 24 种海外视觉风格详细介绍
 
-完整工艺规范见 [`skills/editorial-cover/references/styles-catalog.md`](./skills/editorial-cover/references/styles-catalog.md)（每次使用时默认智能推荐 **4 种**反差鲜明的最搭风格，用户也可随时查看全部 24 种或自由指定任意编号/自定义风格）：
+完整英文工艺提示词见 [`skills/editorial-cover/references/styles-catalog.md`](./skills/editorial-cover/references/styles-catalog.md)。每次调用 Skill 时，AI 会按文章内容默认推荐 **4 种**反差鲜明的最搭风格，你也可以直接报编号 `1–24` 指定使用：
 
-* **A. 哲学版画与黑白深度（5 种）**
-  1. 黑白哲学版画场景风 ｜ 2. 暗黑刮版画 / 黑白超现实史诗大片 ｜ 3. 浅纸底居中单一版画意象 + 单点色 ｜ 4. 黑底极简几何哲理风 ｜ 5. 涂黑诗 / 黑墨删减书页风
-* **B. 极简静物、编辑印刷与思维图表（8 种）**
-  6. 暖米色极简静物光影实拍风 ｜ 7. 古典版画雕像 × 现代科技撞色风 ｜ 8. 纸质杂志拼贴风 ｜ 9. 网格极简大字报风 ｜ 10. 孔版套印 / 丝网印刷风 ｜ 11. 极简黑白线条插画风 ｜ 12. 极简思维模型 / 概念图表风 ｜ 13. 复古旧报纸 / 历史档案书刊风
-* **C. 科技、AI 极简品牌与纪实（7 种）**
-  14. 暗黑极简卡片光晕科技风 ｜ 15. 暗黑实体档案 / 复古实物道具桌拍风 ｜ 16. 地图档案与调查拼贴板风 ｜ 17. 扁平矢量渐变科普风 ｜ 18. 复古中世纪现代海报风 ｜ 19. 浅白极简轻科技与单锚点风 ｜ 20. 双品牌极简协同连接风
-* **D. 极简电影与干净 3D（4 种）**
-  21. 极简影棚 3D 剧场风 ｜ 22. 积木拼搭微缩风 ｜ 23. 立体纸艺微缩雕塑风 ｜ 24. 超现实 35mm 电影胶片概念风
+### A. 哲学版画与黑白深邃感（5 种）
+
+1. **黑白哲学版画场景风**（[图库 4 张](./skills/editorial-cover/references/style-gallery/01-%E9%BB%91%E7%99%BD%E5%93%B2%E5%AD%A6%E7%89%88%E7%94%BB%E5%9C%BA%E6%99%AF%E9%A3%8E)）
+   - **画面特征**：19 世纪铜版排线与点刻笔触，温润米白旧纸底，1–2 个微小孤独剪影面对宏伟的隐喻建筑（无尽阶梯、巨石阵、迷宫、灯塔）。
+   - **克制边界**：严格单色或极微弱冷灰调，留出大片安静负空间，不添杂碎装饰。
+   - **最搭题材**：人生思考、认知升级、哲学随笔、慢阅读长文。
+2. **暗黑刮版画与黑白超现实史诗大片**（[图库 15 张](./skills/editorial-cover/references/style-gallery/02-%E6%9A%97%E9%BB%91%E5%88%AE%E7%89%88%E7%94%BB%E4%B8%8E%E9%BB%91%E7%99%BD%E8%B6%85%E7%8E%B0%E5%AE%9E%E5%8F%B2%E8%AF%97%E5%A4%A7%E7%89%87)）
+   - **画面特征**：纯黑真空底色上用极细白色刮版刻线与强聚光束打出戏剧化明暗（地下洞窟图书馆、黑暗棋盘孤王、黑洞宇航员）。
+   - **克制边界**：必须保留高纯度黑底，避免糊成平淡灰调；默认纯图无字。
+   - **最搭题材**：底层规律探讨、自我突破、硬核思辨、X 长文 `5:2` 无字顶图。
+3. **浅纸底居中单一版画意象 + 单点色**（[图库 8 张](./skills/editorial-cover/references/style-gallery/03-%E6%B5%85%E7%BA%B8%E5%BA%95%E5%B1%85%E4%B8%AD%E5%8D%95%E4%B8%80%E7%89%88%E7%94%BB%E6%84%8F%E8%B1%A1%2B%E5%8D%95%E7%82%B9%E8%89%B2)）
+   - **画面特征**：大面积浅灰或暖米白纸底正中央，只放**唯一一个**古典墨线版画意象（推石西西弗斯、红蓝药丸双手、提线木偶），允许点缀 1 处高饱和单点色。
+   - **克制边界**：严禁添加第二个背景道具、边框或风景地平线。
+   - **最搭题材**：二元抉择、自律习惯、心理机制、极简观点表达。
+4. **黑底极简几何哲理风**（[图库 6 张](./skills/editorial-cover/references/style-gallery/04-%E9%BB%91%E5%BA%95%E6%9E%81%E7%AE%80%E5%87%A0%E4%BD%95%E5%93%B2%E7%90%86%E9%A3%8E)）
+   - **画面特征**：纯哑光黑画布上只放锋利白线几何符号、轨道曲线或克制无衬线短句（如一条孤线标出你的位置）。
+   - **克制边界**：零立体倒角、零炫光特效、零装饰纹理。
+   - **最搭题材**：战略定位、逆向思考、工程哲学、极简播客单集。
+5. **涂黑诗与黑墨删减书页风**（[图库 2 张](./skills/editorial-cover/references/style-gallery/05-%E6%B6%82%E9%BB%91%E8%AF%97%E4%B8%8E%E9%BB%91%E5%A2%A8%E5%88%A0%E5%87%8F%E4%B9%A6%E9%A1%B5%E9%A3%8E)）
+   - **画面特征**：真实的旧书印刷内页被粗犷黑墨涂抹覆盖，只露出 3–8 个刺眼白色印刷单词组成犀利短句。
+   - **克制边界**：保留纸页油墨肌理与真实书版字体，露出的词必须一眼看清。
+   - **最搭题材**：反共识书评、行业祛魅、金句凝练、小红书情绪竖图。
+
+---
+
+### B. 极简静物、编辑印刷与思维图表（8 种）
+
+6. **暖米色极简静物光影实拍风**（[图库 14 张](./skills/editorial-cover/references/style-gallery/06-%E6%9A%96%E7%B1%B3%E8%89%B2%E6%9E%81%E7%AE%80%E9%9D%99%E7%89%A9%E5%85%89%E5%BD%B1%E5%AE%9E%E6%8B%8D%E9%A3%8E)）
+   - **画面特征**：温暖沙米色台面或粗糙艺术纸面，斜射午后自然阳光拉出长长的建筑感投影，桌面上只有 1–2 个真实材质静物构成隐喻（素描牛与铜牛、阶梯黑皮笔记本、手工捏陶、木魔方）。
+   - **克制边界**：最多 2 个实体道具，保持自然静谧阳光感，绝不拍成反光塑料电商广告。
+   - **最搭题材**：写作心法、产品打磨、长期主义、个人成长。
+7. **古典版画雕像 × 现代科技撞色风**（[图库 13 张](./skills/editorial-cover/references/style-gallery/07-%E5%8F%A4%E5%85%B8%E7%89%88%E7%94%BB%E9%9B%95%E5%83%8F%C3%97%E7%8E%B0%E4%BB%A3%E7%A7%91%E6%8A%80%E6%92%9E%E8%89%B2%E9%A3%8E)）
+   - **画面特征**：古希腊大理石雕像或古版画人物，与电光黄、钴蓝、朱红单色背景以及电脑、机械脑、现代眼镜等科技物件碰撞。
+   - **克制边界**：高饱和撞色控制在 1 种主纯色，避免变成五颜六色大杂烩。
+   - **最搭题材**：AI 人文冲突、技术伦理、古老智慧对照现代工具。
+8. **纸质杂志拼贴风**（[图库 11 张](./skills/editorial-cover/references/style-gallery/08-%E7%BA%B8%E8%B4%A8%E6%9D%82%E5%BF%97%E6%8B%BC%E8%B4%B4%E9%A3%8E)）
+   - **画面特征**：剪报式黑白照片、复古版画物件、撕纸毛边与克制几何色块重叠，带有海外独立杂志的编辑张力。
+   - **克制边界**：剪切图层控制在 4 个以内，四周留足干净纸底呼吸空间。
+   - **最搭题材**：社会文化观察、跨学科随笔、消费与生活方式评论。
+9. **网格极简大字报风**（[图库 11 张](./skills/editorial-cover/references/style-gallery/09-%E7%BD%91%E6%A0%BC%E6%9E%81%E7%AE%80%E5%A4%A7%E5%AD%97%E6%8A%A5%E9%A3%8E)）
+   - **画面特征**：严格的瑞士网格结构，大字号加粗无衬线或衬线字体直接充当画面建筑主体，配高对比纯色块或大面积留白。
+   - **克制边界**：严禁渐变发光立体字、严禁投影描边、严禁塞满无意义装饰小字。
+   - **最搭题材**：宣言式观点、年度盘点、Substack 专栏、小红书高点击文字封面。
+10. **孔版套印与丝网印刷风**（[图库 12 张](./skills/editorial-cover/references/style-gallery/10-%E5%AD%94%E7%89%88%E5%A5%97%E5%8D%B0%E4%B8%8E%E4%B8%9D%E7%BD%91%E5%8D%B0%E5%88%B7%E9%A3%8E)）
+    - **画面特征**：2–3 层低饱和或撞色油墨轻微错位叠印，伴随细腻网点颗粒与独立印刷画册的纸张粗糙肌理。
+    - **克制边界**：最多 3 种套印油墨色，保持平面印刷质感。
+    - **最搭题材**：独立出版、方法论拆解、播客节目与创作者手记。
+11. **极简黑白线条插画风**（[图库 14 张](./skills/editorial-cover/references/style-gallery/11-%E6%9E%81%E7%AE%80%E9%BB%91%E7%99%BD%E7%BA%BF%E6%9D%A1%E6%8F%92%E7%94%BB%E9%A3%8E)）
+    - **画面特征**：暖米白或纯白底色上用灵动墨水线条勾勒幽默或机智的视觉比喻，最多加 1 种点缀色（如橘红、钴蓝）。
+    - **克制边界**：始终保持轻盈的 2D 平面手绘感，绝不渲染成厚重写实 3D。
+    - **最搭题材**：职场沟通、团队协作、产品经理日常、幽默洞察。
+12. **极简思维模型与概念图表风**（[图库 22 张](./skills/editorial-cover/references/style-gallery/12-%E6%9E%81%E7%AE%80%E6%80%9D%E7%BB%B4%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%A6%82%E5%BF%B5%E5%9B%BE%E8%A1%A8%E9%A3%8E)）
+    - **画面特征**：干净白底或黑底上只放**唯一一张**一眼看懂的模型图（四象限、复利曲线、同心圆周期、雷达模型、Agent 执行流）与极简标注。
+    - **克制边界**：一张图只讲清一个核心模型，严禁塞满复杂后台仪表盘或蚂蚁小字。
+    - **最搭题材**：商业分析、技术架构科普、方法论总结、AI 工作流拆解。
+13. **复古旧报纸与历史档案书刊风**（[图库 3 张](./skills/editorial-cover/references/style-gallery/13-%E5%A4%8D%E5%8F%A4%E6%97%A7%E6%8A%A5%E7%BA%B8%E4%B8%8E%E5%8E%86%E5%8F%B2%E6%A1%A3%E6%A1%88%E4%B9%A6%E5%88%8A%E9%A3%8E)）
+    - **画面特征**：泛黄新闻纸、经典报头层级版式、历史纪实黑白照片或古董印刷机网点质感。
+    - **克制边界**：保持出版档案克制感，不生造大段乱码假正文。
+    - **最搭题材**：行业编年史、经典案例考古、宏观经济与人物传记。
+
+---
+
+### C. 科技、AI 极简品牌与纪实（7 种）
+
+14. **暗黑极简卡片光晕科技风**（[图库 17 张](./skills/editorial-cover/references/style-gallery/14-%E6%9A%97%E9%BB%91%E6%9E%81%E7%AE%80%E5%8D%A1%E7%89%87%E5%85%89%E6%99%95%E7%A7%91%E6%8A%80%E9%A3%8E)）
+    - **画面特征**：深炭黑画布搭配 1px 极细发光边框、柔和径向环境光晕或暗黑巨构光束，配干净现代无衬线标题。
+    - **克制边界**：光晕颜色控制在 1–2 种克制冷暖色，严禁赛博朋克霓虹轰炸或满屏代码雨。
+    - **最搭题材**：AI 模型发布解读、开发者基础设施、前沿工程实践。
+15. **暗黑实体档案与复古道具桌拍风**（[图库 6 张](./skills/editorial-cover/references/style-gallery/15-%E6%9A%97%E9%BB%91%E5%AE%9E%E4%BD%93%E6%A1%A3%E6%A1%88%E4%B8%8E%E5%A4%8D%E5%8F%A4%E9%81%93%E5%85%B7%E6%A1%8C%E6%8B%8D%E9%A3%8E)）
+    - **画面特征**：纯黑哑光桌面微距棚拍真实物理道具（火漆封缄的机密档案手册、扇形排开的复古彩色卡带），文字自然印刷在封面材质上。
+    - **克制边界**：背景保持纯粹暗调哑光桌面，禁止凌乱办公杂物。
+    - **最搭题材**：内部实操手册、机密复盘、高价值工具合集、付费专栏封面。
+16. **地图档案与调查拼贴板风**（[图库 3 张](./skills/editorial-cover/references/style-gallery/16-%E5%9C%B0%E5%9B%BE%E6%A1%A3%E6%A1%88%E4%B8%8E%E8%B0%83%E6%9F%A5%E6%8B%BC%E8%B4%B4%E6%9D%BF%E9%A3%8E)）
+    - **画面特征**：做旧牛皮纸、历史等高线地图、照片墙线索连线、荧光笔划痕与局部特写景深，带出调查记者抽丝剥茧的氛围。
+    - **克制边界**：视觉线索路径必须清晰有重心，防止乱成一团。
+    - **最搭题材**：商业调查、供应链溯源、历史地理叙事、真相还原长文。
+17. **扁平矢量渐变科普风**（[图库 5 张](./skills/editorial-cover/references/style-gallery/17-%E6%89%81%E5%B9%B3%E7%9F%A2%E9%87%8F%E6%B8%90%E5%8F%98%E7%A7%91%E6%99%AE%E9%A3%8E)）
+    - **画面特征**：高度凝练的扁平几何矢量图形搭配丝滑发光渐变色彩，塑造宏大或微观秩序感。
+    - **克制边界**：矢量边缘锐利干净，不混入粗糙写实噪点或杂乱贴图。
+    - **最搭题材**：科普长文、数据与算法原理、未来趋势预测。
+18. **复古中世纪现代海报风**（[图库 18 张](./skills/editorial-cover/references/style-gallery/18-%E5%A4%8D%E5%8F%A4%E4%B8%AD%E4%B8%96%E7%BA%AA%E7%8E%B0%E4%BB%A3%E6%B5%B7%E6%8A%A5%E9%A3%8E)）
+    - **画面特征**：1950–1970 年代黄金期刊与科普杂志海报美学，几何化叙事插画、暖调复古低饱和配色与细腻纸纹。
+    - **克制边界**：全图严格控制在 3–4 个复古色，造型简洁利落。
+    - **最搭题材**：科技人文故事、历史叙事、长篇特稿与书信体专栏。
+19. **浅白极简轻科技与单锚点风**（[图库 10 张](./skills/editorial-cover/references/style-gallery/19-%E6%B5%85%E7%99%BD%E6%9E%81%E7%AE%80%E8%BD%BB%E7%A7%91%E6%8A%80%E4%B8%8E%E5%8D%95%E9%94%9A%E7%82%B9%E9%A3%8E)）
+    - **画面特征**：纯白、暖白或极浅冷灰底色配合大面积留白，全场只放**一个**视觉锚点（轻 2D 品牌标识、单条墨线连接或极简卡片），可选粗体黑字标题。
+    - **克制边界**：所有色彩严格锁在单一锚点内部，绝不铺背景网格、代码或炫光溢出，绝不拍成沉重硬件广告。
+    - **最搭题材**：单个 AI 工具实测、开源项目介绍、轻量教程与更新日志。
+20. **双品牌极简协同连接风**（[图库 5 张](./skills/editorial-cover/references/style-gallery/20-%E5%8F%8C%E5%93%81%E7%89%8C%E6%9E%81%E7%AE%80%E5%8D%8F%E5%90%8C%E8%BF%9E%E6%8E%A5%E9%A3%8E)）
+    - **画面特征**：浅灰或纯白极简画布上左右对称摆放两个同等大小的极简应用图标或品牌标志，中间用**一根干净连线或符号**（`+`、`×`、`vs`）直白表达协同或对比，底部可配简短标题。
+    - **克制边界**：只表达两个工具之间的一条关系，严禁画成多分支复杂流程图或仪表盘。
+    - **最搭题材**：工具联动教程（如 Claude + MCP / TradingView）、双模型横评对比。
+
+---
+
+### D. 极简电影与干净 3D（4 种）
+
+21. **极简影棚 3D 剧场风**（[图库 10 张](./skills/editorial-cover/references/style-gallery/21-%E6%9E%81%E7%AE%80%E5%BD%B1%E6%A3%9A3D%E5%89%A7%E5%9C%BA%E9%A3%8E)）
+    - **画面特征**：低饱和极简影棚舞台、建筑基座或磨砂桌面，摆放克制的 3D 几何道具（棱镜折射、苔藓旧电脑、木块方孔），配柔和影棚柔光箱质感与接触阴影。
+    - **克制边界**：道具数量极少、配色 ≤ 3–4 种，严禁廉价油腻塑料反光。
+    - **最搭题材**：产品发布、AI Agent 设计哲学、系统设计长文。
+22. **积木拼搭微缩风**（[图库 1 张](./skills/editorial-cover/references/style-gallery/22-%E7%A7%AF%E6%9C%A8%E6%8B%BC%E6%90%AD%E5%BE%AE%E7%BC%A9%E9%A3%8E)）
+    - **画面特征**：仅用 3–4 种克制色彩的模块化方块、骨牌或哑光 ABS 积木搭建微型结构，干净微距影棚布光。
+    - **克制边界**：严禁七彩儿童玩具堆砌，保持建筑级秩序感。
+    - **最搭题材**：模块化架构、多米诺连锁效应、从零搭建实战。
+23. **立体纸艺微缩雕塑风**（[图库 2 张](./skills/editorial-cover/references/style-gallery/23-%E7%AB%8B%E4%BD%93%E7%BA%B8%E8%89%BA%E5%BE%AE%E7%BC%A9%E9%9B%95%E5%A1%91%E9%A3%8E)）
+    - **画面特征**：多层厚磅特种艺术纸折叠、激光精雕折纸切面与层叠柔阴影（如纸张叠山、纸艺流水线），带有静谧雕塑美感。
+    - **克制边界**：纸层配色统一柔和（2–4 调），避免琐碎剪纸花边。
+    - **最搭题材**：知识管理、信息工程、创作流程与组织演化。
+24. **超现实 35mm 电影胶片概念风**（[图库 15 张](./skills/editorial-cover/references/style-gallery/24-%E8%B6%85%E7%8E%B0%E5%AE%9E35mm%E7%94%B5%E5%BD%B1%E8%83%B6%E7%89%87%E6%A6%82%E5%BF%B5%E9%A3%8E)）
+    - **画面特征**：真实 35mm 胶片颗粒、对称克制的电影布光与强烈比例反差（灰调人群中的唯一彩衣人、巨型建筑光缝下的孤影、破碎巨石阵）。
+    - **克制边界**：画面冷静克制，严禁假 HDR 锐化或商业硬广打光，且**不放真人口播大头照**。
+    - **最搭题材**：时代宏观判断、反共识独立思考、年度长篇总结。
 
 ---
 
@@ -83,7 +191,7 @@
 ```
 
 > [!NOTE]
-> **参考图使用声明**：`style-gallery/` 下的 134 张参考图片**仅作为视觉风格学习与 AI 审美参考使用**，严禁照抄原图构图或内容，也不用于商业二次分发。所有参考图版权归原作者所有，如原作者不希望被收录，请提交 Issue 联系，我们将第一时间移除。
+> **参考图使用声明**：`style-gallery/` 下的 227 张参考图片**仅作为视觉风格学习与 AI 审美参考使用**，严禁照抄原图构图或内容，也不用于商业二次分发。所有参考图版权归原作者所有，如原作者不希望被收录，请提交 Issue 联系，我们将第一时间移除。
 
 ---
 
