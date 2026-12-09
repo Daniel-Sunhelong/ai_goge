@@ -18,6 +18,12 @@ Send this line to any AI Agent that supports Agent Skills:
 Please install the Skill from this repository: https://github.com/Daniel-Sunhelong/ai_goge
 ```
 
+Or install via CLI:
+
+```bash
+npx skills add Daniel-Sunhelong/ai_goge
+```
+
 ---
 
 ## Highlights
@@ -174,6 +180,21 @@ Full craft rules and guardrails live in [`skills/editorial-cover/references/styl
     - **Craft**: Authentic 35mm film grain, calm symmetrical cinematic lighting, and dramatic crowd or scale contrast (one vivid figure against muted gray silhouettes, monumental light gaps).
     - **Guardrail**: Calm cinematic framing; zero artificial HDR look and **no talking-head portraits**.
     - **Best for**: Macro predictions, contrarian essays, year-end retrospective long-reads.
+
+---
+
+## Real-World Demo: Article → 3-Stage Ideation → Dual-Style Covers
+
+Below is an actual end-to-end run on a long-form engineering essay (*Critical Thinking When Agents Do the Work*):
+
+1. **Core Paradox Extraction**: Skipping cliché robots and glowing brains, the Visual Creativity Engine distills the central tension—agents generate fluent work and green checks in seconds, yet human accountability cannot be offloaded.
+2. **Concept & Subtraction**: Distilled into **The Hollow Signature**—a pristine top-side stamp or plinth whose supporting foundation is quietly crumbling underneath.
+3. **Final Exports (X Articles `5:2`, `1983×793`, wordless)**: Generated across two contrasting styles from the same concept:
+
+| Selected Style | Generated Top Cover (`1983 × 793`, wordless) |
+| :--- | :---: |
+| **#03 Centered Isolated Engraving + Spot Accent**<br>One tilted wooden seal fracturing into stippled ink dust on vast pale archival paper, punctuated by a single crimson ink droplet | ![Style 03 Demo](./screenshots/demo-critical-thinking-style03.jpg) |
+| **#07 Classic Engraving + Vivid Modern Accent**<br>Flat electric-teal backdrop: a classical scribe poised over a hollowed, crumbling stone plinth facing stacked manuscripts and a bright green checkmark | ![Style 07 Demo](./screenshots/demo-critical-thinking-style07.jpg) |
 
 ---
 
